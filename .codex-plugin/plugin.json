@@ -1,0 +1,30 @@
+{
+  "name": "oauthlock",
+  "version": "0.1.0",
+  "description": "MCP OAuth 2.1, confused-deputy, token-passthrough, JWT & least-privilege scope auditor.",
+  "author": {
+    "name": "Abhi Chokshi",
+    "url": "https://github.com/AbhiChokshi"
+  },
+  "homepage": "https://github.com/AbhiChokshi/oauthlock",
+  "repository": "https://github.com/AbhiChokshi/oauthlock",
+  "license": "MIT",
+  "keywords": ["mcp", "oauth2", "jwt", "confused-deputy", "token-passthrough", "least-privilege", "security"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "oauthlock",
+    "shortDescription": "MCP OAuth 2.1 & confused-deputy auditor",
+    "longDescription": "Zero-dependency scanner for MCP Authorization Spec violations: token passthrough, missing aud/iss, unpinned JWTs, confused-deputy proxy/DCR traps, PKCE downgrades, wildcard scopes, and hardcoded secrets in IDE mcp.json configs.",
+    "developerName": "Abhi Chokshi",
+    "category": "Security",
+    "capabilities": ["Instructions"],
+    "websiteURL": "https://github.com/AbhiChokshi/oauthlock",
+    "defaultPrompt": [
+      "Audit this repo with oauthlock scan.",
+      "Suggest least-privilege OAuth scope replacements with oauthlock suggest.",
+      "Run oauthlock replay-attack."
+    ],
+    "brandColor": "#38BDF8",
+    "logo": "./assets/logo.svg"
+  }
+}

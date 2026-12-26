@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "oauthlock",
+  "description": "MCP OAuth 2.1, confused-deputy, token-passthrough & least-privilege scope auditor.",
+  "owner": {
+    "name": "Abhi Chokshi",
+    "url": "https://github.com/AbhiChokshi"
+  },
+  "plugins": [
+    {
+      "name": "oauthlock",
+      "description": "Catch MCP OAuth 2.1, JWT, token-passthrough, and over-scoped permission flaws across code and IDE configs.",
+      "source": "./",
+      "category": "security"
+    }
+  ]
+}

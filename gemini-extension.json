@@ -1,0 +1,6 @@
+{
+  "name": "oauthlock",
+  "version": "0.1.0",
+  "description": "MCP OAuth 2.1, confused-deputy, token-passthrough & least-privilege scope auditor.",
+  "contextFileName": "AGENTS.md"
+}

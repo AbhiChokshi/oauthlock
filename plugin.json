@@ -1,0 +1,11 @@
+{
+  "name": "oauthlock",
+  "version": "0.1.0",
+  "description": "MCP OAuth 2.1, confused-deputy, token-passthrough, JWT & least-privilege scope auditor with 6-case red-team self-test.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Scan this project with oauthlock for MCP OAuth 2.1 and JWT flaws",
+    "Run oauthlock suggest to narrow over-scoped OAuth permissions and fix mcp.json secrets",
+    "Run oauthlock replay-attack to verify the 6-case self-test"
+  ]
+}

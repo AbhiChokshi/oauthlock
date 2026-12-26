@@ -1,0 +1,1 @@
+Never pass incoming Authorization headers to downstream APIs (MCP token passthrough). Always pin JWT algorithms and verify aud/iss. Never hardcode tokens inside mcp.json. Use PKCE S256 and least-privilege OAuth scopes; verify with `oauthlock scan .`.

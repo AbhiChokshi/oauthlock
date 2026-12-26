@@ -1,0 +1,7 @@
+---
+description: Audit MCP OAuth 2.1, JWT middleware, and mcp.json configs using oauthlock
+globs: ["**/mcp.json", "**/.mcp.json", "**/claude_desktop_config.json", "**/*auth*.{js,ts,py}", "**/*oauth*.{js,ts,py}"]
+alwaysApply: false
+---
+
+Never forward incoming Authorization headers downstream (`TOKEN_PASSTHROUGH`), never trust `jwt.decode()` without signature verification, always validate JWT `algorithms`, `aud`, and `iss`, and never hardcode tokens inside `mcp.json`. Run `oauthlock scan .` after changes.

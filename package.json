@@ -1,0 +1,54 @@
+{
+  "name": "@abhichokshi/oauthlock",
+  "version": "0.1.0",
+  "description": "MCP OAuth 2.1, confused-deputy, token-passthrough, JWT & least-privilege scope auditor with built-in 6-case red-team self-test.",
+  "type": "module",
+  "bin": {
+    "oauthlock": "./bin/oauthlock.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "rules",
+    "assets",
+    "plugin.json",
+    "AGENTS.md",
+    "INSTALL.md",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "replay": "node bin/oauthlock.mjs replay-attack"
+  },
+  "keywords": [
+    "mcp",
+    "oauth",
+    "oauth2",
+    "jwt",
+    "security",
+    "confused-deputy",
+    "token-passthrough",
+    "least-privilege",
+    "rbac",
+    "ai-agents",
+    "auth0",
+    "claude-code",
+    "cursor",
+    "antigravity"
+  ],
+  "author": "Abhi Chokshi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbhiChokshi/oauthlock.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
