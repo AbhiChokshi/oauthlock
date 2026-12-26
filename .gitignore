@@ -1,4 +1,6 @@
 node_modules/
+extension/core/
+*.vsix
 *.bak
 .DS_Store
 Thumbs.db

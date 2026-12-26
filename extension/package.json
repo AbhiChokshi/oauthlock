@@ -1,0 +1,53 @@
+{
+  "name": "oauthlock-ide",
+  "displayName": "OAuthLock — MCP OAuth 2.1 Audit",
+  "description": "MCP OAuth 2.1, confused-deputy, token-passthrough, JWT & least-privilege auditor sidebar for VS Code, Cursor, and Antigravity.",
+  "version": "0.1.0",
+  "publisher": "AbhiChokshi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbhiChokshi/oauthlock.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Security", "Other"],
+  "activationEvents": [
+    "onView:oauthlock.dashboard",
+    "onCommand:oauthlock.openDashboard",
+    "onCommand:oauthlock.scan",
+    "onCommand:oauthlock.suggest",
+    "onCommand:oauthlock.replayAttack"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "oauthlock",
+          "title": "OAuthLock",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "oauthlock": [
+        {
+          "type": "webview",
+          "id": "oauthlock.dashboard",
+          "name": "OAuth 2.1 Audit"
+        }
+      ]
+    },
+    "commands": [
+      { "command": "oauthlock.openDashboard", "title": "OAuthLock: Open Dashboard" },
+      { "command": "oauthlock.scan", "title": "OAuthLock: Scan Workspace" },
+      { "command": "oauthlock.suggest", "title": "OAuthLock: Suggest Least-Privilege Fixes" },
+      { "command": "oauthlock.replayAttack", "title": "OAuthLock: Run 6-Case Replay-Attack" }
+    ]
+  },
+  "scripts": {
+    "package": "node package.mjs"
+  }
+}
